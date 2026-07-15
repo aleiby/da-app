@@ -11,7 +11,7 @@
     "@airgap/beacon-sdk": "^4.6.4",
     "@pinata/sdk": "^1.2.1",
     "@taquito/beacon-wallet": "^24.0.0",
-    "@taquito/signer": "^24.0.0",
+    "@taquito/signer": "^25.0.0",
     "@taquito/taquito": "^24.0.0",
     "@types/node": "^20.0.0",
     "@types/react": "^18.3.0",
